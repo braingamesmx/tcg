@@ -1,9 +1,9 @@
 name: TCGPlayer Price Scrapper
 
 on:
-  workflow_dispatch: # Permite ejecutarlo manualmente desde la pestaña Actions
-  schedule:
-    - cron: '30 17 * * *' # Executes every day at 17:30 UTC (9:30 AM PST)
+  workflow_dispatch: # Triggered on schedule by Pipedream or manually from the Actions tab
+  # schedule:
+  #   - cron: '30 17 * * *' # Executes every day at 17:30 UTC (9:30 AM PST)
 
 jobs:
   build-and-test:
