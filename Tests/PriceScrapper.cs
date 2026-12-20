@@ -18,18 +18,18 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Tests
             string itemURL,
             decimal minPriceUsd,
             decimal discount,
-            string isDynamic) // 👈 ADDED 8TH PARAMETER HERE
+            string isDynamic)
         {
             string logHeader = $"[Item #{itemNumber}] {itemName}";
 
             // IF PRECIO DINAMICO IS "NO": Bypass browser scraping completely
             if (string.Equals(isDynamic, "No", StringComparison.OrdinalIgnoreCase))
             {
-                WriteLog($"{logHeader} | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD (${minPriceUsd:F2}).");
+                WriteLog($"{logHeader} | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price (${minPriceUsd:F2}).");
 
                 string currentItemPrice = "$0.00";
                 string currentItemShippingPrice = "$0.00";
-                decimal totalUsd = minPriceUsd;
+                decimal totalUsd = 0m; // <-- Fixed: keeps Column F at $0.00 for "No" rows
 
                 AddPendingRow(sortIndex, new List<object> {
                     barCode,                  // 0
@@ -37,10 +37,11 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Tests
                     itemName,                 // 2
                     currentItemPrice,         // 3: Column D ($0.00)
                     currentItemShippingPrice, // 4: Column E ($0.00)
-                    totalUsd.ToString("F2"),  // 5: Column F (Total USD = minPriceUsd)
+                    totalUsd.ToString("F2"),  // 5: Column F ($0.00)
                     itemURL,                  // 6
-                    minPriceUsd,              // 7
-                    discount                  // 8
+                    minPriceUsd,              // 7: Column I (Direct MXN value)
+                    discount,                 // 8: Column K (Discount %)
+                    isDynamic                 // 9: Flag for Base.cs
                 });
 
                 return;
@@ -87,7 +88,8 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Tests
                     totalUsd.ToString("F2"),  // 5
                     itemURL,                  // 6
                     minPriceUsd,              // 7
-                    discount                  // 8
+                    discount,                 // 8
+                    isDynamic                 // 9: <-- Added! Prevents ArgumentOutOfRangeException in Base.cs
                 });
             }
             catch (Exception ex)

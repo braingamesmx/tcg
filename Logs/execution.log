@@ -1,138 +1,245 @@
-=== TCGPlayer Scraper Log Run Started: 10/15/2026 12:00:05 PM ===
+=== TCGPlayer Scraper Log Run Started: 12/19/2026 10:45:24 PM ===
 
-[12:00:05] Stale rows wiped from Tracker (Columns A to K down to row 2000).
-[12:00:13] [Item #648686] Avatar: The Last Airbender - Commander's Bundle | Scraped Raw -> Base: '$174.98', Shipping: '0', Market: '$168.16'
-[12:00:18] [Item #648643] Avatar: The Last Airbender - Play Booster Display | Scraped Raw -> Base: '$124.00', Shipping: '0', Market: '$125.86'
-[12:00:18]   [OVERRIDE] Market Price ($125.86) > Scraped Total ($124.00). Overriding calculation to Market Price.
-[12:00:18] [Item #648640] Avatar: The Last Airbender - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.67).
-[12:00:22] [Item #541235] Bloomburrow - Play Booster Display | Scraped Raw -> Base: '$210.42', Shipping: '0', Market: '$207.73'
-[12:00:22] [Item #541234] Bloomburrow - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.11).
-[12:00:26] [Item #618890] FINAL FANTASY - Play Booster Display | Scraped Raw -> Base: '$243.99', Shipping: '14.99', Market: '$249.14'
-[12:00:26] [Item #618889] FINAL FANTASY - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.67).
-[12:00:30] [Item #656340] Lorwyn Eclipsed - Bundle | Scraped Raw -> Base: '$67.97', Shipping: '0', Market: '$67.17'
-[12:00:34] [Item #656322] Lorwyn Eclipsed - Collector Booster Display | Scraped Raw -> Base: '$408.00', Shipping: '10.99', Market: '$414.50'
-[12:00:34] [Item #656318] Lorwyn Eclipsed - Collector Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($36.11).
-[12:00:38] [Item #656312] Lorwyn Eclipsed - Play Booster Display | Scraped Raw -> Base: '$104.88', Shipping: '4.99', Market: '$111.09'
-[12:00:38]   [OVERRIDE] Market Price ($111.09) > Scraped Total ($109.87). Overriding calculation to Market Price.
-[12:00:38] [Item #656311] Lorwyn Eclipsed - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.11).
-[12:00:42] [Item #675615] Marvel Super Heroes - Bundle | Scraped Raw -> Base: '$41.20', Shipping: '0', Market: '$40.32'
-[12:00:46] [Item #675625] Marvel Super Heroes - Draft Night | Scraped Raw -> Base: '$81.00', Shipping: '8.99', Market: '$87.38'
-[12:00:50] [Item #675617] Marvel Super Heroes - Gift Bundle | Scraped Raw -> Base: '$73.78', Shipping: '0', Market: '$73.24'
-[12:00:55] [Item #675603] Marvel Super Heroes - Play Booster Display | Scraped Raw -> Base: '$109.85', Shipping: '0', Market: '$108.52'
-[12:00:55] [Item #675602] Marvel Super Heroes - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($7.22).
-[12:00:59] [Item #675634] Marvel Super Heroes Commander Deck - Avengers Assemble | Scraped Raw -> Base: '$49.35', Shipping: '0', Market: '$46.66'
-[12:01:02] [Item #675631] Marvel Super Heroes Commander Deck - Doom Prevails | Scraped Raw -> Base: '$62.85', Shipping: '0', Market: '$59.84'
-[12:01:06] [Item #675632] Marvel Super Heroes Commander Deck - The Fantastic Four | Scraped Raw -> Base: '$28.00', Shipping: '9.99', Market: '$34.81'
-[12:01:10] [Item #675633] Marvel Super Heroes Commander Deck - Wakanda Forever | Scraped Raw -> Base: '$35.18', Shipping: '0', Market: '$32.80'
-[12:01:14] [Item #675619] Marvel Super Heroes Scene Box - Heroes United | Scraped Raw -> Base: '$18.88', Shipping: '4.99', Market: '$18.68'
-[12:01:18] [Item #675620] Marvel Super Heroes Scene Box - Villains Unleashed | Scraped Raw -> Base: '$16.38', Shipping: '4.99', Market: '$19.70'
-[12:01:18] [Item #621106] Marvel's Spider-Man - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.67).
-[12:01:18] [Item #692979] Reality Fracture - Play Booster | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.11).
-[12:01:22] [Item #692989] Reality Fracture Commander Deck - Multiverse Reforged | Scraped Raw -> Base: '$51.72', Shipping: '0', Market: '$50.64'
-[12:01:26] [Item #675561] Secrets of Strixhaven - Bundle | Scraped Raw -> Base: '$46.72', Shipping: '0', Market: '$48.34'
-[12:01:26]   [OVERRIDE] Market Price ($48.34) > Scraped Total ($46.72). Overriding calculation to Market Price.
-[12:01:30] [Item #675555] Secrets of Strixhaven - Play Booster Display | Scraped Raw -> Base: '$141.34', Shipping: '0', Market: '$140.36'
-[12:01:30] [Item #675554] Secrets of Strixhaven - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.11).
-[12:01:34] [Item #675568] Secrets of Strixhaven Commander Deck - Prismari Artistry | Scraped Raw -> Base: '$29.99', Shipping: '10.99', Market: '$44.63'
-[12:01:34]   [OVERRIDE] Market Price ($44.63) > Scraped Total ($40.98). Overriding calculation to Market Price.
-[12:01:34] [Item #657851] Teenage Mutant Ninja Turtles - Collector Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($41.67).
-[12:01:38] [Item #657863] Teenage Mutant Ninja Turtles - Pizza Bundle | Scraped Raw -> Base: '$98.98', Shipping: '0', Market: '$93.67'
-[12:01:42] [Item #657849] Teenage Mutant Ninja Turtles - Play Booster Display | Scraped Raw -> Base: '$108.89', Shipping: '0', Market: '$107.26'
-[12:01:42] [Item #657848] Teenage Mutant Ninja Turtles - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.67).
-[12:01:45] [Item #657865] Teenage Mutant Ninja Turtles Commander Deck - Turtle Power | Scraped Raw -> Base: '$58.36', Shipping: '0', Market: '$55.10'
-[12:01:49] [Item #692966] The Hobbit - Bundle | Scraped Raw -> Base: '$50.00', Shipping: '0', Market: '$54.72'
-[12:01:49]   [OVERRIDE] Market Price ($54.72) > Scraped Total ($50.00). Overriding calculation to Market Price.
-[12:01:49] [Item #692962] The Hobbit - Collector Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($75.00).
-[12:01:53] [Item #692960] The Hobbit - Play Booster Display | Scraped Raw -> Base: '$147.70', Shipping: '0', Market: '$148.08'
-[12:01:53]   [OVERRIDE] Market Price ($148.08) > Scraped Total ($147.70). Overriding calculation to Market Price.
-[12:01:53] [Item #692959] The Hobbit - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($7.22).
-[12:01:59] [Item #692968] The Hobbit Scene Box - Crack the Plates | Scraped Raw -> Base: '$49.98', Shipping: '0', Market: '$49.52'
-[12:02:03] [Item #692969] The Hobbit Scene Box - Treasures of Smaug | Scraped Raw -> Base: '$61.83', Shipping: '0', Market: '$61.18'
-[12:02:03] [Item #484914] Universes Beyond: The Lord of the Rings: Tales of Middle-earth - Jumpstart Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($16.67).
-[12:02:06] [Item #682789] Double Pack Set Vol. 10 - Adventure on Kami's Island (OP15-EB04) | Scraped Raw -> Base: '$38.40', Shipping: '0', Market: '$38.26'
-[12:02:11] [Item #693364] Double Pack Set Vol. 11 - The Time of Battle (OP16) | Scraped Raw -> Base: '$28.00', Shipping: '3.00', Market: '$29.95'
-[12:02:15] [Item #666578] Double Pack Set Vol. 9 - The Azure Sea's Seven (OP14-EB04) | Scraped Raw -> Base: '$38.99', Shipping: '1.99', Market: '$35.26'
-[12:02:19] [Item #561689] Double Pack Set Volume 5 - Two Legends (OP08) | Scraped Raw -> Base: '$59.94', Shipping: '0', Market: '$44.79'
-[12:02:23] [Item #666891] Extra Booster: One Piece Heroines Edition Box - Extra Booster EB03 | Scraped Raw -> Base: '$306.95', Shipping: '10.00', Market: '$317.36'
-[12:02:23]   [OVERRIDE] Market Price ($317.36) > Scraped Total ($316.95). Overriding calculation to Market Price.
-[12:02:23] [Item #666577] The Azure Sea's Seven Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($10.28).
-[12:02:23] [Item #689341] The Time of Battle Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($9.44).
-[12:02:27] [Item #704169] 30th Celebration Binder Collection | Scraped Raw -> Base: '$108.99', Shipping: '0', Market: '$109.40'
-[12:02:27]   [OVERRIDE] Market Price ($109.40) > Scraped Total ($108.99). Overriding calculation to Market Price.
-[12:02:31] [Item #704171] 30th Celebration Booster Bundle | Scraped Raw -> Base: '$74.99', Shipping: '0', Market: '$73.98'
-[12:02:36] [Item #704143] 30th Celebration Elite Trainer Box | Scraped Raw -> Base: '$129.00', Shipping: '5.95', Market: '$134.85'
-[12:02:42] [Item #704168] 30th Celebration Greninja ex Box | Scraped Raw -> Base: '$58.10', Shipping: '1.49', Market: '$56.57'
-[12:02:46] [Item #704182] 30th Celebration Mini Tin | Scraped Raw -> Base: '$34.30', Shipping: '1.49', Market: '$31.42'
-[12:02:50] [Item #704153] 30th Celebration Poster Collection | Scraped Raw -> Base: '$28.75', Shipping: '8.99', Market: '$30.87'
-[12:02:53] [Item #704146] 30th Celebration Tech Sticker Collection | Scraped Raw -> Base: '$34.99', Shipping: '1.00', Market: '$34.39'
-[12:02:53] [Item #672434] Ascended Heroes Booster Pack - ME | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($10.00).
-[12:02:53] [Item #672434] Ascended Heroes Booster Pack - ME | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($13.06).
-[12:02:53] [Item #672434] Ascended Heroes Booster Pack - ME Español | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($9.17).
-[12:02:57] [Item #666906] Ascended Heroes Collection - Erika (3-Tab) | Scraped Raw -> Base: '$28.50', Shipping: '2.00', Market: '$30.45'
-[12:03:01] [Item #668496] Ascended Heroes Elite Trainer Box | Scraped Raw -> Base: '$147.00', Shipping: '0', Market: '$144.91'
-[12:03:04] [Item #630430] Black Bolt Binder Collection | Scraped Raw -> Base: '$79.96', Shipping: '0', Market: '$79.80'
-[12:03:08] [Item #242807] Celebrations Collection Dragapult Prime | Scraped Raw -> Base: '$95.98', Shipping: '3.99', Market: '$78.62'
-[12:03:12] [Item #242811] Celebrations Elite Trainer Box | Scraped Raw -> Base: '$300.00', Shipping: '14.99', Market: '$337.27'
-[12:03:12]   [OVERRIDE] Market Price ($337.27) > Scraped Total ($314.99). Overriding calculation to Market Price.
-[12:03:17] [Item #684458] Chaos Rising 3-Pack Blister | Scraped Raw -> Base: '$22.95', Shipping: '0', Market: '$21.46'
-[12:03:21] [Item #684444] Chaos Rising Booster Box | Scraped Raw -> Base: '$174.00', Shipping: '3.00', Market: '$183.74'
-[12:03:21]   [OVERRIDE] Market Price ($183.74) > Scraped Total ($177.00). Overriding calculation to Market Price.
-[12:03:24] [Item #684456] Chaos Rising Booster Bundle | Scraped Raw -> Base: '$35.60', Shipping: '0', Market: '$35.59'
-[12:03:24] [Item #684446] Chaos Rising Booster Pack - ME04 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.67).
-[12:03:28] [Item #684450] Chaos Rising Elite Trainer Box | Scraped Raw -> Base: '$69.95', Shipping: '0', Market: '$69.67'
-[12:03:28] [Item #624683] Destined Rivals Booster Pack - SV10 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($8.89).
-[12:03:31] [Item #673436] First Partner Illustration Collection Series 1 | Scraped Raw -> Base: '$63.98', Shipping: '0', Market: '$62.90'
-[12:03:35] [Item #688712] First Partner Illustration Collection Series 2 | Scraped Raw -> Base: '$26.25', Shipping: '0', Market: '$25.93'
-[12:03:39] [Item #684106] League Battle Deck Mega Lucario ex | Scraped Raw -> Base: '$7.45', Shipping: '8.49', Market: '$15.59'
-[12:03:43] [Item #671250] Mega Charizard Tin | Scraped Raw -> Base: '$36.00', Shipping: '8.49', Market: '$45.59'
-[12:03:43]   [OVERRIDE] Market Price ($45.59) > Scraped Total ($44.49). Overriding calculation to Market Price.
-[12:03:47] [Item #654213] Mega Charizard X ex Ultra Premium Collection | Scraped Raw -> Base: '$228.30', Shipping: '0', Market: '$225.90'
-[12:03:47] [Item #644352] Mega Evolution Booster Pack - ME01 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($8.61).
-[12:03:52] [Item #644279] Mega Evolution Elite Trainer Box Mega Gardevoir | Scraped Raw -> Base: '$115.00', Shipping: '9.99', Market: '$121.24'
-[12:03:56] [Item #648394] Mega Evolution Elite Trainer Box Mega Lucario | Scraped Raw -> Base: '$120.00', Shipping: '5.00', Market: '$128.70'
-[12:03:56]   [OVERRIDE] Market Price ($128.70) > Scraped Total ($125.00). Overriding calculation to Market Price.
-[12:03:59] [Item #649392] Mega Heroes Mini Tin Display | Scraped Raw -> Base: '$222.22', Shipping: '0', Market: '$279.97'
-[12:03:59]   [OVERRIDE] Market Price ($279.97) > Scraped Total ($222.22). Overriding calculation to Market Price.
-[12:04:03] [Item #656487] Mega Lucario ex Premium Figure Collection | Scraped Raw -> Base: '$48.39', Shipping: '9.99', Market: '$54.90'
-[12:04:03] [Item #528038] Paldean Fates Booster Pack - SV Español | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($12.22).
-[12:04:03] [Item #512822] Paradox Rift Booster Pack - SV04 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($7.22).
-[12:04:07] [Item #512813] Paradox Rift Elite Trainer Box Iron Valiant | Scraped Raw -> Base: '$135.45', Shipping: '0', Market: '$135.78'
-[12:04:07]   [OVERRIDE] Market Price ($135.78) > Scraped Total ($135.45). Overriding calculation to Market Price.
-[12:04:11] [Item #512815] Paradox Rift Elite Trainer Box Roaring Moon | Scraped Raw -> Base: '$140.00', Shipping: '3.99', Market: '$133.32'
-[12:04:15] [Item #706309] Perfect Order 3 Pack Blister | Scraped Raw -> Base: '$598.95', Shipping: '0', Market: '-'
-[12:04:19] [Item #672394] Perfect Order Booster Box | Scraped Raw -> Base: '$165.00', Shipping: '3.00', Market: '$174.54'
-[12:04:19]   [OVERRIDE] Market Price ($174.54) > Scraped Total ($168.00). Overriding calculation to Market Price.
-[12:04:24] [Item #672396] Perfect Order Booster Bundle | Scraped Raw -> Base: '$37.00', Shipping: '2.00', Market: '$39.39'
-[12:04:24]   [OVERRIDE] Market Price ($39.39) > Scraped Total ($39.00). Overriding calculation to Market Price.
-[12:04:27] [Item #672401] Perfect Order Elite Trainer Box | Scraped Raw -> Base: '$71.29', Shipping: '2.00', Market: '$72.69'
-[12:04:31] [Item #654160] Phantasmal Flames Booster Bundle | Scraped Raw -> Base: '$84.94', Shipping: '0', Market: '$85.23'
-[12:04:31]   [OVERRIDE] Market Price ($85.23) > Scraped Total ($84.94). Overriding calculation to Market Price.
-[12:04:31] [Item #654144] Phantasmal Flames Booster Pack - ME02 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($10.00).
-[12:04:31] [Item #654144] Phantasmal Flames Booster Pack - ME02 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($9.72).
-[12:04:35] [Item #654136] Phantasmal Flames Elite Trainer Box | Scraped Raw -> Base: '$153.92', Shipping: '5.98', Market: '$148.24'
-[12:04:38] [Item #692939] Pitch Black Booster Box | Scraped Raw -> Base: '$183.48', Shipping: '0', Market: '$182.12'
-[12:04:38] [Item #692944] Pitch Black Booster Pack - ME05 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.67).
-[12:04:42] [Item #692947] Pitch Black Elite Trainer Box | Scraped Raw -> Base: '$79.95', Shipping: '0', Market: '$77.99'
-[12:04:42] [Item #593294] Prismatic Evolutions Booster Pack - SV Español | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($9.44).
-[12:04:46] [Item #650799] Prismatic Evolutions Premium Figure Collection | Scraped Raw -> Base: '$216.60', Shipping: '0', Market: '$217.10'
-[12:04:46]   [OVERRIDE] Market Price ($217.10) > Scraped Total ($216.60). Overriding calculation to Market Price.
-[12:04:46] [Item #476451] Scarlet & Violet Booster Pack - SV01 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($8.89).
-[12:04:46] [Item #557331] Stellar Crown Booster Pack - SV07 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($7.22).
-[12:04:50] [Item #565606] Surging Sparks Booster Box | Scraped Raw -> Base: '$301.99', Shipping: '0', Market: '$298.11'
-[12:04:50] [Item #565604] Surging Sparks Booster Pack - SV08 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.94).
-[12:04:53] [Item #565630] Surging Sparks Elite Trainer Box | Scraped Raw -> Base: '$115.95', Shipping: '9.99', Market: '$119.26'
-[12:04:59] [Item #656997] Team Rocket’s Moltres ex Ultra-Premium Collection | Scraped Raw -> Base: '$315.00', Shipping: '9.99', Market: '$328.90'
-[12:04:59]   [OVERRIDE] Market Price ($328.90) > Scraped Total ($324.99). Overriding calculation to Market Price.
-[12:04:59] [Item #532841] Temporal Forces Booster Pack - SV05 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($7.22).
-[12:05:03] [Item #635368] Origins - Booster Display | Scraped Raw -> Base: '$226.99', Shipping: '0', Market: '$221.71'
-[12:05:03] [Item #635366] Origins - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($12.22).
-[12:05:07] [Item #661934] Spiritforged - Booster Display | Scraped Raw -> Base: '$169.99', Shipping: '0', Market: '$173.34'
-[12:05:07]   [OVERRIDE] Market Price ($173.34) > Scraped Total ($169.99). Overriding calculation to Market Price.
-[12:05:07] [Item #661954] Spiritforged - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($7.22).
-[12:05:07] [Item #678149] Unleashed - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($6.94).
-[12:05:11] [Item #678162] Unleashed - Vault Bundle | Scraped Raw -> Base: '$67.90', Shipping: '0', Market: '$67.36'
-[12:05:14] [Item #693380] Vendetta - Booster Display | Scraped Raw -> Base: '$139.99', Shipping: '0', Market: '$139.71'
-[12:05:14] [Item #693377] Vendetta - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using Min USD ($7.22).
-[12:05:18] [Item #697971] Vendetta - Showdown Decks: Zed vs Shen | Scraped Raw -> Base: '$11.02', Shipping: '4.99', Market: '$15.32'
-[12:05:18] === Execution Finished in 00:05:13.638 ===
-[12:05:19] Successfully updated Google Sheet with scraped data.
+[22:45:24] Stale rows wiped from Tracker (Columns A to K down to row 2000).
+[22:45:34] [Item #1111111] Boulder n Tray Blue | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($300.00).
+[22:45:34] [Item #1111111] Boulder n Tray Clear | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($300.00).
+[22:45:34] [Item #1111111] Boulder n Tray Green | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($300.00).
+[22:45:34] [Item #1111111] Boulder n Tray Red | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($300.00).
+[22:45:34] [Item #1111111] Boulder n Tray White | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($300.00).
+[22:45:34] [Item #1111111] Dragon Shield Dual Matte Sleeves | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($280.00).
+[22:45:34] [Item #646578] One Piece Card Game: Official Dice and Dice Case Set | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($450.00).
+[22:45:34] [Item #231506] Ultimate Guard Magnetic Card Case (35 pt) | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($130.00).
+[22:45:34] [Item #1111111] Vivid Deluxe 9-Pocket Zippered PRO-Binder | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($1100.00).
+[22:45:37] [Item #565626] Ultra Limit Booster Box | Scraped Raw -> Base: '$138.88', Shipping: '0', Market: '$137.72'
+[22:45:37] [Item #4988601381727] FINAL FANTASY VII BRING ARTS Action Figure - CLOUD STRIFE | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($2400.00).
+[22:45:37] [Item #95931] Stranger Things HeroClix Iconix: The Upside Down | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($1100.00).
+[22:45:40] [Item #648686] Avatar: The Last Airbender - Commander's Bundle | Scraped Raw -> Base: '$201.00', Shipping: '5.00', Market: '$200.69'
+[22:45:43] [Item #648643] Avatar: The Last Airbender - Play Booster Display | Scraped Raw -> Base: '$138.47', Shipping: '0', Market: '$136.27'
+[22:45:43] [Item #648640] Avatar: The Last Airbender - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($120.00).
+[22:45:46] [Item #541235] Bloomburrow - Play Booster Display | Scraped Raw -> Base: '$234.99', Shipping: '2.99', Market: '$232.28'
+[22:45:46] [Item #541234] Bloomburrow - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($120.00).
+[22:45:48] [Item #541243] Bloomburrow - Starter Kit | Scraped Raw -> Base: '$79.88', Shipping: '0', Market: '$73.18'
+[22:45:51] [Item #618890] FINAL FANTASY - Play Booster Display | Scraped Raw -> Base: '$300.00', Shipping: '9.99', Market: '$304.65'
+[22:45:51] [Item #618889] FINAL FANTASY - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($155.00).
+[22:45:53] [Item #656340] Lorwyn Eclipsed - Bundle | Scraped Raw -> Base: '$61.54', Shipping: '0', Market: '$61.18'
+[22:45:56] [Item #656322] Lorwyn Eclipsed - Collector Booster Display | Scraped Raw -> Base: '$403.99', Shipping: '0', Market: '$389.70'
+[22:45:56] [Item #656318] Lorwyn Eclipsed - Collector Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($670.00).
+[22:45:59] [Item #656312] Lorwyn Eclipsed - Play Booster Display | Scraped Raw -> Base: '$109.17', Shipping: '5.00', Market: '$106.09'
+[22:45:59] [Item #656311] Lorwyn Eclipsed - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($120.00).
+[22:46:01] [Item #656331] Lorwyn Eclipsed 60-Card Theme Deck - Angels | Scraped Raw -> Base: '$30.00', Shipping: '0', Market: '$29.53'
+[22:46:04] [Item #675615] Marvel Super Heroes - Bundle | Scraped Raw -> Base: '$40.00', Shipping: '0', Market: '$41.37'
+[22:46:04]   [OVERRIDE] Market Price ($41.37) > Scraped Total ($40.00). Overriding calculation to Market Price.
+[22:46:07] [Item #675625] Marvel Super Heroes - Draft Night | Scraped Raw -> Base: '$77.97', Shipping: '0', Market: '$79.57'
+[22:46:07]   [OVERRIDE] Market Price ($79.57) > Scraped Total ($77.97). Overriding calculation to Market Price.
+[22:46:10] [Item #675617] Marvel Super Heroes - Gift Bundle | Scraped Raw -> Base: '$89.99', Shipping: '4.99', Market: '$83.14'
+[22:46:12] [Item #675603] Marvel Super Heroes - Play Booster Display | Scraped Raw -> Base: '$105.01', Shipping: '0', Market: '$103.50'
+[22:46:12] [Item #675602] Marvel Super Heroes - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($130.00).
+[22:46:15] [Item #675634] Marvel Super Heroes Commander Deck - Avengers Assemble | Scraped Raw -> Base: '$52.98', Shipping: '0', Market: '$51.27'
+[22:46:18] [Item #675631] Marvel Super Heroes Commander Deck - Doom Prevails | Scraped Raw -> Base: '$83.65', Shipping: '0', Market: '$76.55'
+[22:46:20] [Item #675632] Marvel Super Heroes Commander Deck - The Fantastic Four | Scraped Raw -> Base: '$40.59', Shipping: '0', Market: '$38.71'
+[22:46:23] [Item #675633] Marvel Super Heroes Commander Deck - Wakanda Forever | Scraped Raw -> Base: '$42.94', Shipping: '0', Market: '$43.40'
+[22:46:23]   [OVERRIDE] Market Price ($43.40) > Scraped Total ($42.94). Overriding calculation to Market Price.
+[22:46:25] [Item #675619] Marvel Super Heroes Scene Box - Heroes United | Scraped Raw -> Base: '$22.68', Shipping: '0', Market: '$22.20'
+[22:46:28] [Item #675620] Marvel Super Heroes Scene Box - Villains Unleashed | Scraped Raw -> Base: '$19.90', Shipping: '0', Market: '$19.62'
+[22:46:28] [Item #621106] Marvel's Spider-Man - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($120.00).
+[22:46:28] [Item #1111111] MTG Singles | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($0.01).
+[22:46:31] [Item #692983] Reality Fracture - Collector Booster Display | Scraped Raw -> Base: '$336.98', Shipping: '2.00', Market: '$345.11'
+[22:46:31]   [OVERRIDE] Market Price ($345.11) > Scraped Total ($338.98). Overriding calculation to Market Price.
+[22:46:31] [Item #692979] Reality Fracture - Play Booster | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($110.00).
+[22:46:33] [Item #692980] Reality Fracture - Play Booster Display | Scraped Raw -> Base: '$113.65', Shipping: '4.99', Market: '$119.00'
+[22:46:33]   [OVERRIDE] Market Price ($119.00) > Scraped Total ($118.64). Overriding calculation to Market Price.
+[22:46:36] [Item #692989] Reality Fracture Commander Deck - Multiverse Reforged | Scraped Raw -> Base: '$48.00', Shipping: '10.00', Market: '$54.33'
+[22:46:39] [Item #675561] Secrets of Strixhaven - Bundle | Scraped Raw -> Base: '$51.04', Shipping: '3.95', Market: '$53.02'
+[22:46:42] [Item #675555] Secrets of Strixhaven - Play Booster Display | Scraped Raw -> Base: '$158.97', Shipping: '0', Market: '$156.82'
+[22:46:42] [Item #675554] Secrets of Strixhaven - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($110.00).
+[22:46:45] [Item #675570] Secrets of Strixhaven Commander Deck - Lorehold Spirit | Scraped Raw -> Base: '$49.50', Shipping: '0', Market: '$48.22'
+[22:46:47] [Item #675568] Secrets of Strixhaven Commander Deck - Prismari Artistry | Scraped Raw -> Base: '$54.40', Shipping: '0', Market: '$52.00'
+[22:46:50] [Item #706154] Star Trek - Beam Me Up Bundle | Scraped Raw -> Base: '$128.00', Shipping: '0', Market: '$128.79'
+[22:46:50]   [OVERRIDE] Market Price ($128.79) > Scraped Total ($128.00). Overriding calculation to Market Price.
+[22:46:52] [Item #706150] Star Trek - Bundle | Scraped Raw -> Base: '$42.90', Shipping: '0', Market: '$42.90'
+[22:46:55] [Item #706142] Star Trek - Collector Booster Display | Scraped Raw -> Base: '$384.94', Shipping: '0', Market: '$379.65'
+[22:46:57] [Item #706167] Star Trek - Commander Deck | Scraped Raw -> Base: '$46.34', Shipping: '0', Market: '$45.65'
+[22:47:00] [Item #706162] Star Trek - Draft Night | Scraped Raw -> Base: '$109.00', Shipping: '0', Market: '$132.58'
+[22:47:00]   [OVERRIDE] Market Price ($132.58) > Scraped Total ($109.00). Overriding calculation to Market Price.
+[22:47:03] [Item #706138] Star Trek - Play Booster Display | Scraped Raw -> Base: '$107.99', Shipping: '0', Market: '$107.22'
+[22:47:05] [Item #706138] Star Trek - Play Booster Display - Español | Scraped Raw -> Base: '$107.99', Shipping: '0', Market: '$107.22'
+[22:47:05] [Item #706136] Star Trek - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($130.00).
+[22:47:05] [Item #706136] Star Trek - Play Booster Pack - Español | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($85.00).
+[22:47:08] [Item #706227] Star Trek - Prerelease Pack | Scraped Raw -> Base: '$26.23', Shipping: '0', Market: '$24.35'
+[22:47:10] [Item #706227] Star Trek - Prerelease Pack - Español | Scraped Raw -> Base: '$26.23', Shipping: '0', Market: '$24.35'
+[22:47:13] [Item #706158] Star Trek - Scene Box - Divergent Timelines | Scraped Raw -> Base: '$20.48', Shipping: '3.99', Market: '$22.66'
+[22:47:15] [Item #706157] Star Trek - Scene Box - Enterprise-Q | Scraped Raw -> Base: '$28.34', Shipping: '0', Market: '$26.24'
+[22:47:15] [Item #657851] Teenage Mutant Ninja Turtles - Collector Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($770.00).
+[22:47:18] [Item #657863] Teenage Mutant Ninja Turtles - Pizza Bundle | Scraped Raw -> Base: '$92.00', Shipping: '0', Market: '$90.01'
+[22:47:21] [Item #657849] Teenage Mutant Ninja Turtles - Play Booster Display | Scraped Raw -> Base: '$107.96', Shipping: '2.00', Market: '$108.02'
+[22:47:21] [Item #657848] Teenage Mutant Ninja Turtles - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($120.00).
+[22:47:23] [Item #657858] Teenage Mutant Ninja Turtles - Turtle Team-Up | Scraped Raw -> Base: '$41.48', Shipping: '1.99', Market: '$40.16'
+[22:47:26] [Item #657865] Teenage Mutant Ninja Turtles Commander Deck - Turtle Power | Scraped Raw -> Base: '$58.79', Shipping: '0', Market: '$56.66'
+[22:47:29] [Item #692966] The Hobbit - Bundle | Scraped Raw -> Base: '$54.75', Shipping: '0', Market: '$55.63'
+[22:47:29]   [OVERRIDE] Market Price ($55.63) > Scraped Total ($54.75). Overriding calculation to Market Price.
+[22:47:29] [Item #692962] The Hobbit - Collector Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($1100.00).
+[22:47:31] [Item #692960] The Hobbit - Play Booster Display | Scraped Raw -> Base: '$137.37', Shipping: '0', Market: '$136.69'
+[22:47:31] [Item #692959] The Hobbit - Play Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($130.00).
+[22:47:34] [Item #692968] The Hobbit Scene Box - Crack the Plates | Scraped Raw -> Base: '$39.69', Shipping: '0', Market: '$39.10'
+[22:47:36] [Item #692969] The Hobbit Scene Box - Treasures of Smaug | Scraped Raw -> Base: '$59.44', Shipping: '0', Market: '$56.23'
+[22:47:36] [Item #484914] Universes Beyond: The Lord of the Rings: Tales of Middle-earth - Jumpstart Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($300.00).
+[22:47:39] [Item #682789] Double Pack Set Vol. 10 - Adventure on Kami's Island (OP15-EB04) | Scraped Raw -> Base: '$30.50', Shipping: '5.99', Market: '$34.69'
+[22:47:42] [Item #693364] Double Pack Set Vol. 11 - The Time of Battle (OP16) | Scraped Raw -> Base: '$25.95', Shipping: '5.99', Market: '$28.26'
+[22:47:44] [Item #712907] Double Pack Set Vol. 13 - OP18 | Scraped Raw -> Base: '$24.00', Shipping: '1.00', Market: '$24.85'
+[22:47:47] [Item #666578] Double Pack Set Vol. 9 - The Azure Sea's Seven (OP14-EB04) | Scraped Raw -> Base: '$31.01', Shipping: '1.99', Market: '$32.49'
+[22:47:49] [Item #561689] Double Pack Set Volume 5 - Two Legends (OP08) | Scraped Raw -> Base: '$44.44', Shipping: '0', Market: '$47.03'
+[22:47:49]   [OVERRIDE] Market Price ($47.03) > Scraped Total ($44.44). Overriding calculation to Market Price.
+[22:47:52] [Item #666891] Extra Booster: One Piece Heroines Edition Box - Extra Booster EB03 | Scraped Raw -> Base: '$247.95', Shipping: '0', Market: '$250.55'
+[22:47:52]   [OVERRIDE] Market Price ($250.55) > Scraped Total ($247.95). Overriding calculation to Market Price.
+[22:47:54] [Item #711385] Extra Booster: One Piece Heroines Edition Vol. 2 (EB05) | Scraped Raw -> Base: '$182.89', Shipping: '0', Market: '$182.54'
+[22:47:57] [Item #727129] Gift Collection -ONE PIECE Heroines- Set | Scraped Raw -> Base: '$67.99', Shipping: '0', Market: '$67.03'
+[22:47:57] [Item #1111111] One Piece Singles | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($0.01).
+[22:48:00] [Item #690659] Premium Card Collection -Live Action Edition Vol.2 Baroque Works | Scraped Raw -> Base: '$37.94', Shipping: '2.00', Market: '$43.42'
+[22:48:00]   [OVERRIDE] Market Price ($43.42) > Scraped Total ($39.94). Overriding calculation to Market Price.
+[22:48:02] [Item #690658] Premium Card Collection -Live Action Edition Vol.2 Straw Hat Crew | Scraped Raw -> Base: '$32.99', Shipping: '2.00', Market: '$38.01'
+[22:48:02]   [OVERRIDE] Market Price ($38.01) > Scraped Total ($34.99). Overriding calculation to Market Price.
+[22:48:05] [Item #692138] Starter Deck EX: Luffy & Ace - ST-30 | Scraped Raw -> Base: '$25.99', Shipping: '5.99', Market: '$27.16'
+[22:48:05] [Item #666577] The Azure Sea's Seven Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($190.00).
+[22:48:08] [Item #712901] The Dominance of God Booster Box - OP18 | Scraped Raw -> Base: '$162.00', Shipping: '0', Market: '$158.83'
+[22:48:10] [Item #689336] The Time of Battle Booster Box (OP16) | Scraped Raw -> Base: '$184.17', Shipping: '0', Market: '$184.17'
+[22:48:10] [Item #689341] The Time of Battle Booster Pack (OP16) | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($165.00).
+[22:48:13] [Item #543595] Ultra Deck: The Three Brothers - ST-13 | Scraped Raw -> Base: '$68.70', Shipping: '0', Market: '$70.16'
+[22:48:13]   [OVERRIDE] Market Price ($70.16) > Scraped Total ($68.70). Overriding calculation to Market Price.
+[22:48:15] [Item #704169] 30th Celebration Binder Collection | Scraped Raw -> Base: '$47.99', Shipping: '0', Market: '$48.28'
+[22:48:15]   [OVERRIDE] Market Price ($48.28) > Scraped Total ($47.99). Overriding calculation to Market Price.
+[22:48:18] [Item #704171] 30th Celebration Booster Bundle | Scraped Raw -> Base: '$61.73', Shipping: '0', Market: '$61.11'
+[22:48:18] [Item #696613] 30th Celebration Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($190.00).
+[22:48:18] [Item #704192] 30th Celebration Classic Collection Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($1200.00).
+[22:48:20] [Item #704189] 30th Celebration Ditto Premium Collection | Scraped Raw -> Base: '$78.85', Shipping: '0', Market: '$75.94'
+[22:48:23] [Item #704189] 30th Celebration Ditto Premium Collection - Español | Scraped Raw -> Base: '$78.85', Shipping: '0', Market: '$75.94'
+[22:48:25] [Item #704143] 30th Celebration Elite Trainer Box | Scraped Raw -> Base: '$114.00', Shipping: '2.00', Market: '$115.63'
+[22:48:28] [Item #704193] 30th Celebration Figure Collection - Mew | Scraped Raw -> Base: '$51.00', Shipping: '0', Market: '$53.50'
+[22:48:28]   [OVERRIDE] Market Price ($53.50) > Scraped Total ($51.00). Overriding calculation to Market Price.
+[22:48:30] [Item #704194] 30th Celebration Figure Collection - Mew - Español | Scraped Raw -> Base: '$49.79', Shipping: '0', Market: '$49.21'
+[22:48:32] [Item #704194] 30th Celebration Figure Collection - Mewtwo | Scraped Raw -> Base: '$49.79', Shipping: '0', Market: '$49.21'
+[22:48:35] [Item #704194] 30th Celebration Figure Collection - Mewtwo - Español | Scraped Raw -> Base: '$49.79', Shipping: '0', Market: '$49.21'
+[22:48:38] [Item #704168] 30th Celebration Greninja / Sylveon ex Box - Español | Scraped Raw -> Base: '$45.73', Shipping: '0', Market: '$44.51'
+[22:48:40] [Item #704168] 30th Celebration Greninja ex Box | Scraped Raw -> Base: '$45.73', Shipping: '0', Market: '$44.51'
+[22:48:42] [Item #704182] 30th Celebration Mini Tin | Scraped Raw -> Base: '$22.13', Shipping: '0', Market: '$24.12'
+[22:48:42]   [OVERRIDE] Market Price ($24.12) > Scraped Total ($22.13). Overriding calculation to Market Price.
+[22:48:45] [Item #704182] 30th Celebration Mini Tin - Español | Scraped Raw -> Base: '$22.13', Shipping: '0', Market: '$24.12'
+[22:48:45]   [OVERRIDE] Market Price ($24.12) > Scraped Total ($22.13). Overriding calculation to Market Price.
+[22:48:48] [Item #704153] 30th Celebration Poster Collection | Scraped Raw -> Base: '$28.98', Shipping: '0', Market: '$27.40'
+[22:48:50] [Item #704153] 30th Celebration Poster Collection - Español | Scraped Raw -> Base: '$28.98', Shipping: '0', Market: '$27.40'
+[22:48:52] [Item #704146] 30th Celebration Tech Sticker Collection | Scraped Raw -> Base: '$27.50', Shipping: '1.99', Market: '$26.30'
+[22:48:55] [Item #704190] 30th Celebration Ultra-Premium Collection [Day] | Scraped Raw -> Base: '$309.44', Shipping: '0', Market: '$301.39'
+[22:48:58] [Item #704190] 30th Celebration Ultra-Premium Collection [Day] - Español | Scraped Raw -> Base: '$309.44', Shipping: '0', Market: '$301.39'
+[22:49:00] [Item #704191] 30th Celebration Ultra-Premium Collection [Night] | Scraped Raw -> Base: '$340.27', Shipping: '0', Market: '$333.05'
+[22:49:02] [Item #704191] 30th Celebration Ultra-Premium Collection [Night] - Español | Scraped Raw -> Base: '$340.27', Shipping: '0', Market: '$333.05'
+[22:49:02] [Item #672434] Ascended Heroes Booster Pack - ME | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($195.00).
+[22:49:02] [Item #672434] Ascended Heroes Booster Pack - ME Español | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($170.00).
+[22:49:05] [Item #666906] Ascended Heroes Collection - Erika (3-Tab) | Scraped Raw -> Base: '$26.98', Shipping: '0', Market: '$26.75'
+[22:49:07] [Item #668496] Ascended Heroes Elite Trainer Box | Scraped Raw -> Base: '$134.50', Shipping: '0', Market: '$133.82'
+[22:49:10] [Item #668496] Ascended Heroes Elite Trainer Box - Español | Scraped Raw -> Base: '$134.50', Shipping: '0', Market: '$133.82'
+[22:49:12] [Item #672391] Ascended Heroes First Partners Deluxe Pin Collection - Español | Scraped Raw -> Base: '$52.85', Shipping: '0', Market: '$56.93'
+[22:49:12]   [OVERRIDE] Market Price ($56.93) > Scraped Total ($52.85). Overriding calculation to Market Price.
+[22:49:15] [Item #229278] Battle Styles Build & Battle Box - Español | Scraped Raw -> Base: '$56.56', Shipping: '0', Market: '$52.71'
+[22:49:17] [Item #630430] Black Bolt Binder Collection | Scraped Raw -> Base: '$72.98', Shipping: '2.00', Market: '$74.45'
+[22:49:20] [Item #609597] Blooming Waters Premium Collection - SV: Scarlet & Violet 151 | Scraped Raw -> Base: '$314.98', Shipping: '0', Market: '$306.38'
+[22:49:22] [Item #242807] Celebrations Collection Dragapult Prime | Scraped Raw -> Base: '$83.00', Shipping: '0', Market: '$89.11'
+[22:49:22]   [OVERRIDE] Market Price ($89.11) > Scraped Total ($83.00). Overriding calculation to Market Price.
+[22:49:25] [Item #242811] Celebrations Elite Trainer Box | Scraped Raw -> Base: '$290.19', Shipping: '2.00', Market: '$288.03'
+[22:49:27] [Item #684458] Chaos Rising 3-Pack Blister | Scraped Raw -> Base: '$19.98', Shipping: '0', Market: '$19.32'
+[22:49:30] [Item #684444] Chaos Rising Booster Box | Scraped Raw -> Base: '$173.93', Shipping: '0', Market: '$170.82'
+[22:49:33] [Item #684456] Chaos Rising Booster Bundle | Scraped Raw -> Base: '$38.95', Shipping: '0', Market: '$37.15'
+[22:49:33] [Item #684446] Chaos Rising Booster Pack - ME04 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($120.00).
+[22:49:35] [Item #684450] Chaos Rising Elite Trainer Box | Scraped Raw -> Base: '$70.46', Shipping: '0', Market: '$70.96'
+[22:49:35]   [OVERRIDE] Market Price ($70.96) > Scraped Total ($70.46). Overriding calculation to Market Price.
+[22:49:37] [Item #560625] Charizard ex Super-Premium Collection | Scraped Raw -> Base: '$130.00', Shipping: '0', Market: '$125.05'
+[22:49:40] [Item #712093] Delta Reign 3 Pack Blister [Seel] | Scraped Raw -> Base: '$18.99', Shipping: '0', Market: '$19.18'
+[22:49:40]   [OVERRIDE] Market Price ($19.18) > Scraped Total ($18.99). Overriding calculation to Market Price.
+[22:49:42] [Item #712094] Delta Reign Booster Box | Scraped Raw -> Base: '$159.97', Shipping: '0', Market: '$159.71'
+[22:49:45] [Item #712094] Delta Reign Booster Box - Español | Scraped Raw -> Base: '$159.97', Shipping: '0', Market: '$159.71'
+[22:49:48] [Item #712097] Delta Reign Booster Bundle | Scraped Raw -> Base: '$38.93', Shipping: '0', Market: '$38.74'
+[22:49:50] [Item #712102] Delta Reign Elite Trainer Box | Scraped Raw -> Base: '$69.54', Shipping: '0', Market: '$68.12'
+[22:49:52] [Item #712112] Delta Reign Sleeved Booster Pack | Scraped Raw -> Base: '$6.75', Shipping: '0', Market: '$6.65'
+[22:49:52] [Item #624683] Destined Rivals Booster Pack - SV10 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($175.00).
+[22:49:55] [Item #672394] Equilibrio Perfecto Booster Box | Scraped Raw -> Base: '$167.00', Shipping: '0.99', Market: '$168.97'
+[22:49:55]   [OVERRIDE] Market Price ($168.97) > Scraped Total ($167.99). Overriding calculation to Market Price.
+[22:49:57] [Item #229277] Estilos de Combate Booster Box | Scraped Raw -> Base: '$276.52', Shipping: '2.00', Market: '$273.19'
+[22:50:00] [Item #673436] First Partner Illustration Collection Series 1 | Scraped Raw -> Base: '$51.94', Shipping: '0', Market: '$51.57'
+[22:50:03] [Item #688712] First Partner Illustration Collection Series 2 | Scraped Raw -> Base: '$24.70', Shipping: '0', Market: '$24.85'
+[22:50:03]   [OVERRIDE] Market Price ($24.85) > Scraped Total ($24.70). Overriding calculation to Market Price.
+[22:50:05] [Item #610931] Journey Together Booster Box - Español | Scraped Raw -> Base: '$204.77', Shipping: '0', Market: '$205.78'
+[22:50:05]   [OVERRIDE] Market Price ($205.78) > Scraped Total ($204.77). Overriding calculation to Market Price.
+[22:50:08] [Item #277324] Lost Origin Booster Box - SWSH11 - Español | Scraped Raw -> Base: '$800.00', Shipping: '14.99', Market: '$789.57'
+[22:50:11] [Item #277335] Lost Origin Elite Trainer Box - SWSH11 | Scraped Raw -> Base: '$225.00', Shipping: '8.99', Market: '$220.04'
+[22:50:13] [Item #671250] Mega Charizard Tin | Scraped Raw -> Base: '$47.99', Shipping: '0', Market: '$46.20'
+[22:50:16] [Item #654213] Mega Charizard X ex Ultra Premium Collection | Scraped Raw -> Base: '$214.98', Shipping: '9.99', Market: '$222.14'
+[22:50:16] [Item #644352] Mega Evolution Booster Pack - ME01 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($165.00).
+[22:50:19] [Item #644279] Mega Evolution Elite Trainer Box Mega Gardevoir | Scraped Raw -> Base: '$109.00', Shipping: '5.99', Market: '$119.92'
+[22:50:19]   [OVERRIDE] Market Price ($119.92) > Scraped Total ($114.99). Overriding calculation to Market Price.
+[22:50:21] [Item #648394] Mega Evolution Elite Trainer Box Mega Lucario | Scraped Raw -> Base: '$122.96', Shipping: '0', Market: '$125.60'
+[22:50:21]   [OVERRIDE] Market Price ($125.60) > Scraped Total ($122.96). Overriding calculation to Market Price.
+[22:50:24] [Item #649392] Mega Heroes Mini Tin Display | Scraped Raw -> Base: '$209.98', Shipping: '0', Market: '$223.88'
+[22:50:24]   [OVERRIDE] Market Price ($223.88) > Scraped Total ($209.98). Overriding calculation to Market Price.
+[22:50:26] [Item #656487] Mega Lucario ex Premium Figure Collection | Scraped Raw -> Base: '$67.99', Shipping: '0', Market: '$60.68'
+[22:50:26] [Item #1111111] Mythical Pokemon Foil Playmat | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($900.00).
+[22:50:26] [Item #528038] Paldean Fates Booster Pack - SV Español | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($220.00).
+[22:50:29] [Item #528059] Paldean Fates International Tin - Español | Scraped Raw -> Base: '$107.25', Shipping: '9.99', Market: '$107.80'
+[22:50:29] [Item #512822] Paradox Rift Booster Pack - SV04 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($155.00).
+[22:50:32] [Item #512813] Paradox Rift Elite Trainer Box Iron Valiant | Scraped Raw -> Base: '$127.00', Shipping: '4.99', Market: '$134.43'
+[22:50:32]   [OVERRIDE] Market Price ($134.43) > Scraped Total ($131.99). Overriding calculation to Market Price.
+[22:50:34] [Item #512815] Paradox Rift Elite Trainer Box Roaring Moon | Scraped Raw -> Base: '$140.00', Shipping: '5.99', Market: '$140.77'
+[22:50:37] [Item #672393] Perfect Order 3 Pack Blister | Scraped Raw -> Base: '$19.99', Shipping: '0', Market: '$18.96'
+[22:50:39] [Item #672393] Perfect Order 3 Pack Blister - Español | Scraped Raw -> Base: '$19.99', Shipping: '0', Market: '$18.96'
+[22:50:42] [Item #672394] Perfect Order Booster Box | Scraped Raw -> Base: '$167.00', Shipping: '0.99', Market: '$168.97'
+[22:50:42]   [OVERRIDE] Market Price ($168.97) > Scraped Total ($167.99). Overriding calculation to Market Price.
+[22:50:45] [Item #672396] Perfect Order Booster Bundle | Scraped Raw -> Base: '$30.00', Shipping: '5.99', Market: '$34.68'
+[22:50:45] [Item #672398] Perfect Order Booster Pack - ME03 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($120.00).
+[22:50:47] [Item #672401] Perfect Order Elite Trainer Box | Scraped Raw -> Base: '$54.00', Shipping: '6.00', Market: '$61.12'
+[22:50:47]   [OVERRIDE] Market Price ($61.12) > Scraped Total ($60.00). Overriding calculation to Market Price.
+[22:50:50] [Item #654160] Phantasmal Flames Booster Bundle | Scraped Raw -> Base: '$95.00', Shipping: '0', Market: '$91.22'
+[22:50:50] [Item #654144] Phantasmal Flames Booster Pack - ME02 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($200.00).
+[22:50:52] [Item #654136] Phantasmal Flames Elite Trainer Box | Scraped Raw -> Base: '$159.88', Shipping: '0', Market: '$157.02'
+[22:50:55] [Item #692939] Pitch Black Booster Box | Scraped Raw -> Base: '$173.97', Shipping: '0', Market: '$175.98'
+[22:50:55]   [OVERRIDE] Market Price ($175.98) > Scraped Total ($173.97). Overriding calculation to Market Price.
+[22:50:58] [Item #672396] Pitch Black Booster Bundle | Scraped Raw -> Base: '$30.00', Shipping: '5.99', Market: '$34.68'
+[22:50:58] [Item #692944] Pitch Black Booster Pack - ME05 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($120.00).
+[22:51:00] [Item #692947] Pitch Black Elite Trainer Box | Scraped Raw -> Base: '$72.98', Shipping: '0', Market: '$72.10'
+[22:51:00] [Item #1111111] Pokemon Singles | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($0.01).
+[22:51:00] [Item #1111111] Pokemon Ultimate Trainer | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($750.00).
+[22:51:00] [Item #593294] Prismatic Evolutions Booster Pack - SV Español | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($170.00).
+[22:51:00] [Item #593459] Prismatic Evolutions Mini Tin - Español | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($240.00).
+[22:51:03] [Item #593463] Prismatic Evolutions Mini Tin Display - Español | Scraped Raw -> Base: '$231.92', Shipping: '2.00', Market: '$227.53'
+[22:51:05] [Item #650799] Prismatic Evolutions Premium Figure Collection | Scraped Raw -> Base: '$189.98', Shipping: '5.00', Market: '$194.15'
+[22:51:08] [Item #650799] Prismatic Evolutions Premium Figure Collection - Español | Scraped Raw -> Base: '$189.98', Shipping: '5.00', Market: '$194.15'
+[22:51:10] [Item #622770] Prismatic Evolutions Super-Premium Collection | Scraped Raw -> Base: '$249.97', Shipping: '0', Market: '$245.21'
+[22:51:10] [Item #476451] Scarlet & Violet Booster Pack - SV01 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($160.00).
+[22:51:10] [Item #557331] Stellar Crown Booster Pack - SV07 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($185.00).
+[22:51:13] [Item #565606] Surging Sparks Booster Box | Scraped Raw -> Base: '$290.25', Shipping: '14.99', Market: '$300.50'
+[22:51:13] [Item #565604] Surging Sparks Booster Pack - SV08 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($165.00).
+[22:51:15] [Item #565630] Surging Sparks Elite Trainer Box | Scraped Raw -> Base: '$134.98', Shipping: '0', Market: '$130.48'
+[22:51:18] [Item #656997] Team Rocket’s Moltres ex Ultra-Premium Collection | Scraped Raw -> Base: '$333.98', Shipping: '2.00', Market: '$320.21'
+[22:51:18] [Item #532841] Temporal Forces Booster Pack - SV05 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($200.00).
+[22:51:21] [Item #575198] Terapagos ex Ultra-Premium Collection - Español | Scraped Raw -> Base: '$247.77', Shipping: '0', Market: '$247.77'
+[22:51:23] [Item #668632] Unova Heavy Hitters Premium Collection - SV: Black Bolt | Scraped Raw -> Base: '$110.99', Shipping: '0', Market: '$109.16'
+[22:51:23] [Item #1111111] Diana vs Leona Playmat | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($500.00).
+[22:51:26] [Item #714486] Gift of the Rift Bundle - Gift of the Rift Bundle | Scraped Raw -> Base: '$101.95', Shipping: '0', Market: '$101.64'
+[22:51:26] [Item #1111111] Jayce vs Viktor Playmat | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($500.00).
+[22:51:26] [Item #1111111] Kayle vs Morgana Playmat | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($500.00).
+[22:51:28] [Item #635368] Origins - Booster Display | Scraped Raw -> Base: '$139.95', Shipping: '0', Market: '$135.05'
+[22:51:28] [Item #635366] Origins - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($220.00).
+[22:51:31] [Item #711365] Radiance - Booster Display | Scraped Raw -> Base: '$91.44', Shipping: '0', Market: '$91.36'
+[22:51:31] [Item #711362] Radiance - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($125.00).
+[22:51:31] [Item #1111111] Riftbound Singles | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($0.01).
+[22:51:34] [Item #661934] Spiritforged - Booster Display | Scraped Raw -> Base: '$159.40', Shipping: '0', Market: '$152.22'
+[22:51:34] [Item #661954] Spiritforged - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($130.00).
+[22:51:34] [Item #678149] Unleashed - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($125.00).
+[22:51:36] [Item #678162] Unleashed - Vault Bundle | Scraped Raw -> Base: '$72.98', Shipping: '0', Market: '$72.88'
+[22:51:39] [Item #693380] Vendetta - Booster Display | Scraped Raw -> Base: '$104.49', Shipping: '0', Market: '$105.24'
+[22:51:39]   [OVERRIDE] Market Price ($105.24) > Scraped Total ($104.49). Overriding calculation to Market Price.
+[22:51:39] [Item #693377] Vendetta - Booster Pack | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($130.00).
+[22:51:39] [Item #1111111] Vi vs Jinks Playmat | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($500.00).
+[22:51:42] [Item #502006] 151: Alakazam ex Collection - SV: Scarlet & Violet 151 | Scraped Raw -> Base: '$117.89', Shipping: '2.00', Market: '$117.18'
+[22:51:44] [Item #502007] 151: Zapdos ex Collection - SV: Scarlet & Violet 151 | Scraped Raw -> Base: '$110.00', Shipping: '0', Market: '$107.17'
+[22:51:47] [Item #624679] Destined Rivals Booster Box - SV10 | Scraped Raw -> Base: '$365.00', Shipping: '0.99', Market: '$371.27'
+[22:51:47]   [OVERRIDE] Market Price ($371.27) > Scraped Total ($365.99). Overriding calculation to Market Price.
+[22:51:47] [Item #712099] Delta Reign Booster Pack - ME06 | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price ($125.00).
+[22:51:47] === Execution Finished in 00:06:23.129 ===
+[22:51:48] Successfully updated Google Sheet with scraped data.

@@ -96,18 +96,28 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Utilities
             foreach (var item in sortedRows)
             {
                 var d = item.RowData;
+                bool isStaticPrice = string.Equals(d[9]?.ToString(), "No", StringComparison.OrdinalIgnoreCase);
+
+                string totalMxnFormula = isStaticPrice
+                    ? $"=ROUNDUP(I{rowIndex}*(1 - K{rowIndex}), 0)"        // No: Use Column I directly (already MXN), still apply discount
+                    : $"=ROUNDUP(F{rowIndex}*$C$1*(1 - K{rowIndex}), 0)";  // Yes: Convert Column F (USD) * Exchange Rate, apply discount
+
+                string minMxnFormula = isStaticPrice
+                    ? $"=I{rowIndex}"            // No: Already in MXN — do NOT multiply by exchange rate
+                    : $"=I{rowIndex}*$C$1";      // Yes: Convert USD min price to MXN
+
                 sheetRows.Add(new List<object> {
-                    d[0],                                               // A: Barcode
-                    d[1],                                               // B: Item #
-                    d[2],                                               // C: Nombre
-                    d[3],                                               // D: Base USD
-                    d[4],                                               // E: Shipping USD
-                    d[5],                                               // F: Total USD                                                                        
-                    $"=ROUNDUP(F{rowIndex}*$C$1*(1 - K{rowIndex}), 0)", // G: Total MXN Formula / NEW: Always rounds up to the nearest whole number (0 decimals)
-                    d[6],                                               // H: URL
-                    d[7],                                               // I: Min USD
-                    $"=I{rowIndex}*$C$1",                               // J: Min MXN Formula
-                    d[8]                                                // K: Descuento
+                    d[0],               // A: Barcode
+                    d[1],               // B: Item #
+                    d[2],               // C: Nombre
+                    d[3],               // D: Base USD
+                    d[4],               // E: Shipping USD
+                    d[5],               // F: Total USD ($0.00 for "No" rows)
+                    totalMxnFormula,    // G: Total MXN Formula
+                    d[6],               // H: URL
+                    d[7],               // I: Min USD / Direct MXN value
+                    minMxnFormula,      // J: Min MXN Formula (Fixed!)
+                    d[8]                // K: Descuento
                 });
 
                 rowIndex++;
