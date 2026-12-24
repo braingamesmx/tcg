@@ -18,18 +18,19 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Tests
             string itemURL,
             decimal minPriceUsd,
             decimal discount,
-            string isDynamic)
+            string isDynamic,
+            decimal inflation)
         {
             string logHeader = $"[Item #{itemNumber}] {itemName}";
 
-            // IF PRECIO DINAMICO IS "NO": Bypass browser scraping completely
+            // IF PRECIO DINAMICO IS "NO": Bypass browser scraping and skip inflation completely
             if (string.Equals(isDynamic, "No", StringComparison.OrdinalIgnoreCase))
             {
                 WriteLog($"{logHeader} | Precio Dinamico = 'No'. Bypassed TCGPlayer web scraping. Using direct MXN price (${minPriceUsd:F2}).");
 
                 string currentItemPrice = "$0.00";
                 string currentItemShippingPrice = "$0.00";
-                decimal totalUsd = 0m; // <-- Fixed: keeps Column F at $0.00 for "No" rows
+                decimal totalUsd = 0m;
 
                 AddPendingRow(sortIndex, new List<object> {
                     barCode,                  // 0
@@ -79,6 +80,14 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Tests
 
                 decimal totalUsd = basePriceVal + shippingVal;
 
+                // Apply Inflacion % increase on top of the higher price (Market vs Base + Shipping)
+                if (inflation > 0m)
+                {
+                    decimal preInflation = totalUsd;
+                    totalUsd = totalUsd * (1m + inflation);
+                    WriteLog($"  [INFLATION] Applied {inflation:P2} inflation: ${preInflation:F2} -> ${totalUsd:F2}");
+                }
+
                 AddPendingRow(sortIndex, new List<object> {
                     barCode,                  // 0
                     itemNumber,               // 1
@@ -89,7 +98,7 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Tests
                     itemURL,                  // 6
                     minPriceUsd,              // 7
                     discount,                 // 8
-                    isDynamic                 // 9: <-- Added! Prevents ArgumentOutOfRangeException in Base.cs
+                    isDynamic                 // 9
                 });
             }
             catch (Exception ex)

@@ -12,8 +12,8 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Test_Data
     {
         private const string InventorySpreadsheetId = "1cHg5Qjb2uZrOVMmN_Wz496PS8QwHCqApCJqQORwVLDA";
 
-        // Updated range to read through Column G
-        private const string InventorySheetRange = "'Items Disponibles'!A2:G";
+        // Updated range to read through Column K (Inflacion)
+        private const string InventorySheetRange = "'Items Disponibles'!A2:K";
 
         public static IEnumerable<TestCaseData> ListOfItems()
         {
@@ -88,8 +88,21 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Test_Data
                                 }
                             }
 
-                            // Precio Dinamico (Col H / Index 7)
+                            // Precio Dinamico (Col G / Index 6)
                             string isDynamic = row.Count > 6 ? row[6]?.ToString()?.Trim() ?? "Yes" : "Yes";
+
+                            // Intentionally skipping row[7] (Cantidad), row[8] (Imagen), and row[9] (Precio Distro)
+
+                            // Inflacion (Col K / Index 10)
+                            decimal inflation = 0m;
+                            if (row.Count > 10 && row[10] != null)
+                            {
+                                string rawInflation = row[10].ToString().Replace("%", "").Trim();
+                                if (decimal.TryParse(rawInflation, out var parsedInflation))
+                                {
+                                    inflation = parsedInflation > 1 ? parsedInflation / 100m : parsedInflation;
+                                }
+                            }
 
                             itemsList.Add(new TestCaseData(
                                 sortIndex,
@@ -99,7 +112,8 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Test_Data
                                 itemURL,
                                 minPriceUsd,
                                 discount,
-                                isDynamic
+                                isDynamic,
+                                inflation
                             ));
 
                             sortIndex++;
@@ -114,7 +128,7 @@ namespace TCGPlayerPriceScrapper_PlaywrightVersion.Test_Data
 
             if (itemsList.Count == 0)
             {
-                itemsList.Add(new TestCaseData(0, "196214158801", "704143", "30th Celebration Elite Trainer Box", "https://www.tcgplayer.com/product/704143", 0.00m, 0.15m, "Yes"));
+                itemsList.Add(new TestCaseData(0, "196214158801", "704143", "30th Celebration Elite Trainer Box", "https://www.tcgplayer.com/product/704143", 0.00m, 0.15m, "Yes", 0.00m));
             }
 
             foreach (var item in itemsList)
